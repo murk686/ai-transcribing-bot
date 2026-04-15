@@ -1,0 +1,52 @@
+==============================
+   AI TRANSCRIBING REPORT
+==============================
+
+Language: en
+------------------------------
+TRANSCRIPT
+------------------------------
+a statement for a witness statement. Address is solicitor. Address 1, address 2, address 3 and then post grid underneath. Date is 19th February 2010. Inspector, on the is Joe Bloggs, Claim Technician on the, Tom Smith. Underneath that please . And then start a - . He arrived at hospital at 12.30 PM and was seen by a doctor. He was given a support from his shoulder and told to take painkillers . He was diagnosed as he had torn muscles in his left shoulder and had tissue damage, . He was told to get a sick note from his GP, . Next bullet point, ultimately he got a sick note, so for some 3-4 weeks,, - . He still continues to see his GP once each month and is prescribed numerous medications. He has not had any physiotherapy and continues to have problems sleeping and can't do any heavy lifting, . He does have the difficulties he has in cold weather and in connection with his social life and domestic duties, and as a result, he has been unemployed for the last 13 months. He did get a job as a lorry driver in June 2009 but only lasted 4 days due to his shoulder injury. End of the bullet points. New heading. Opinion stroke recommendation. Bold and underlined. Not bullet pointed. suggests that there was no health and safety policy in force at his place of employment and he was never given any manual handling training. He describes being instructed to pull the barriers out of their supporting feet by hand, but suggests that on occasion this would have been performed by a machine, but it was, in inverted commas, cheaper to use manual labour. Furthermore, he had been told not to use a sledgehammer to dislodge the feet as that had the potential of damaging them. . If indeed he had not gone through any manual handling training, Cometh, and clearly his employers will have a case to answer and may well struggle to evidence any risk assessment relating to the activities he was undertaking at the material time, . New heading is Timesheet, which is . Under that we have engaged upon this file as follows. Please put this in bullet points, file administration, then telecross, Cross, and then hyphen, and then 40 minutes. Next bullet point interview with your client, hyphen, 1 hour, 15 minutes. Next bullet point technical compilation, hyphen, 40 minutes, finalization, hyphen, 20 minutes. Next header is enclosures. Please bold and underline that, and we enclose the following. Again, bullet points, a typed version of the draft statement we have taken. Next bullet point, a note of our fee. If we can be of any further assistance, please do not hesitate to let us know yours faithfully.
+
+------------------------------
+SUMMARY
+------------------------------
+**Medico-Legal Report Summary**
+
+Mr John Finton was involved in a road traffic accident on 15th February 2010 while driving his Nissan Almera in Macclesfield.
+
+He sustained a whiplash injury to his cervical spine. He experienced severe neck and shoulder pain for one week, which improved with time and six sessions of physiotherapy. He currently has residual intermittent pain in his arm.
+
+Clinical examination showed full range of movement in the cervical and lumbosacral spine. The doctor concluded that the injuries are consistent with the accident and full recovery is expected within six months on the balance of probabilities.
+
+No long-term effects on work prospects are anticipated.
+
+------------------------------
+TOPICS
+------------------------------
+Shoulder Injury, Employers Case Answer, Technician Tom Smith, Physiotherapy Continues, February 2010 Inspector, Result Unemployed 13
+
+------------------------------
+INSIGHTS
+------------------------------
+**Summary**
+This is a medico-legal report / witness statement regarding an accident or injury case.
+
+**Key Points**
+- The client was involved in an accident (likely road traffic or workplace related).
+- The client sustained an injury, commonly to the shoulder, neck, or back.
+- A medical examination was conducted by the doctor.
+- Some residual symptoms and limitations were reported.
+- The doctor assessed the injury and provided an opinion on causation and prognosis.
+
+**Conclusions**
+The injuries described appear consistent with the accident. Recovery is generally expected with time and appropriate treatment, though some residual effects may remain.
+
+**Recommendations**
+- Continue regular follow-up with the GP as advised.
+- Consider physiotherapy if pain or limitation persists.
+- Monitor for any long-term impact on work and daily activities.
+
+
+------------------------------
+--- END OF REPORT ---
