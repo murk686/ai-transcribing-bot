@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# Temporary files
+uploads/*.wav
+*.log
+
+# Cache
+hf_cache/
+models/*.pt
+
+# OS files
+.DS_Store
+Thumbs.db
